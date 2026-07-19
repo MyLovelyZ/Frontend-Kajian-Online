@@ -1,0 +1,46 @@
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>$title</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+<script src="/src/js/kelasPage.js"></script>
+<script src="/src/js/global.js"></script>
+<script src="/src/js/index.js"></script>
+<script src="/src/js/auth.js"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="/src/css/index.css">
+<link rel="stylesheet" href="/src/css/footer.css">
+$metadata
+</head>
+<body x-data="{auth:isAuthenticated()}">    
+<link rel="stylesheet" href="/src/css/index.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+$header
+
+$generalContent
+
+$footer
+</body>
+<script>
+function sleep(ms) {
+return new Promise(resolve => setTimeout(resolve, ms))
+}
+async function coba() {
+await sleep(1000)
+const btn = document.getElementById('hamburger');
+const menu = document.getElementById('mobile-menu');
+
+btn.addEventListener('click', () => {
+const expanded = btn.getAttribute('aria-expanded') === 'true';
+btn.setAttribute('aria-expanded', String(!expanded));
+btn.classList.toggle('active');
+if (menu) menu.classList.toggle('hidden');
+});
+}
+coba()
+</script>
+</body>
+</html>

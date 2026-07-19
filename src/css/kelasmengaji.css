@@ -1,0 +1,193 @@
+:root {
+    --main-color: #FFFFFF;
+    --card-color: #D9D9D9;
+    --sec-color: #F2F2F2;
+    --main-green: #57AF5E;
+    --sec-green: #6BDD75;
+    --baru: #4CA52F;
+    --border: #4D9C50;
+}
+
+body {
+  font-family: sans-serif;
+  background-color: var(--main-color);
+  margin: 0;
+}
+/* Hero */
+.hero {
+  background-color: #F2F2F2;
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+}
+.bold {
+  font-weight: bold;
+}
+.hero-btn-container {
+  display: flex;
+  justify-content: flex-end;
+  padding-left: 70vh;
+}
+.hero-btn {
+  background: var(--main-color);
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 9999px;
+  cursor: pointer;
+}
+
+
+
+.kelas-section {
+  padding: 2rem;
+}
+
+.kelas-section h2 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 0.2rem;
+}
+
+.kelas-section p.subtitle {
+  color: #666;
+  margin-bottom: 1.5rem;
+}
+
+.kelas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.kelas-card {
+  background: #f5f5f5;
+  border-radius: 10px;
+  padding: 1rem;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.kelas-card .poster {
+  height: 160px;
+  border-radius: 8px;
+  background: #ddd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #666;
+  margin-bottom: 1rem;
+  font-size: 14px;
+}
+
+.kelas-card h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0 0 0.5rem;
+}
+
+.kelas-card p.desc {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.4;
+  flex-grow: 1;
+}
+
+.kelas-card p.ustadz {
+  font-size: 12px;
+  color: #777;
+  margin-top: 0.5rem;
+}
+
+.kelas-card .badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #22c55e;
+  color: #fff;
+  font-size: 12px;
+  padding: 3px 8px;
+  border-radius: 4px;
+}
+
+.kelas-card button {
+  margin-top: 1rem;
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  background: #000;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.kelas-card button:hover {
+  background: #333;
+}
+  @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes pulse-glow {
+            0%, 100% {
+                box-shadow: 0 0 20px rgba(34, 197, 94, 0.3);
+            }
+            50% {
+                box-shadow: 0 0 30px rgba(34, 197, 94, 0.5);
+            }
+        }
+        
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+        
+        .card-entrance {
+            animation: fadeInUp 0.6s ease-out forwards;
+        }
+        
+        .card-hover {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-8px) scale(1.02);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25), 0 0 30px rgba(34, 197, 94, 0.2);
+        }
+        
+        .loading-pulse {
+            animation: pulse-glow 2s infinite;
+        }
+        
+        .floating-element {
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #059669, #10b981, #34d399);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .card-stagger-1 { animation-delay: 0.1s; }
+        .card-stagger-2 { animation-delay: 0.2s; }
+        .card-stagger-3 { animation-delay: 0.3s; }
+        .card-stagger-4 { animation-delay: 0.4s; }
+        .card-stagger-5 { animation-delay: 0.5s; }
+        .card-stagger-6 { animation-delay: 0.6s; }
